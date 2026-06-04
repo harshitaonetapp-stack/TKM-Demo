@@ -9,6 +9,7 @@ import Reports from './components/Screens/Reports';
 import Chatbot from './components/Screens/Chatbot';
 import AlertDemo from './components/Screens/AlertDemo';
 import AgentSkills from './components/Screens/AgentSkills';
+import AgentBlueprint from './components/Screens/AgentBlueprint';
 
 const LoadingSkeleton = () => (
   <div className="animate-pulse space-y-4 p-6">
@@ -34,7 +35,8 @@ const screens = {
   reports:    Reports,
   chatbot:     Chatbot,
   alerts:      AlertDemo,
-  agentskills: AgentSkills,
+  agentskills:   AgentSkills,
+  agentblueprint: AgentBlueprint,
 };
 
 export default function App() {
